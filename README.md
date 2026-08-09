@@ -67,11 +67,10 @@ The website combines a **premium green & gold visual identity** with responsive 
 │                                                         │
 └─────────────────────────────────────────────────────────┘
 ```
+![Uploading image.png…]()
 
-> 📸 **Add your website screenshot here after deployment.**
 
-```markdown
-![Yashawantha Farms Preview](./assets/preview.png)
+
 ```
 
 ---
