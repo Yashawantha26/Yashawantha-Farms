@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌱 Yashawantha Farms
 
 ### 🚜 Fresh From Our Farm • Naturally Grown • Locally Trusted
@@ -282,3 +283,7 @@ This project is created for educational and portfolio purposes.
 
 </div>
 ```
+=======
+# Yashawantha-Farms
+🌱 Modern responsive agriculture website for Yashawantha Farms | HTML • CSS • JavaScript 🚜🌾
+>>>>>>> dda162c18ac152f09125eb0f57c920e6920a5722
